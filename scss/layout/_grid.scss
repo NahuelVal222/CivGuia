@@ -1,0 +1,111 @@
+@use "../utilities/variables" as *;
+
+
+
+// grid del index
+
+.gridIndex{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: "historia" "objetivo" "civilizaciones";
+    gap: $espaciado-grande;
+    width: 100%;
+    padding: $espaciado-medio;
+}
+
+.historia{
+    grid-area: historia;
+}
+
+.objetivo{
+    grid-area: objetivo;
+}
+
+.resumenCivisIndex{
+    grid-area: civilizaciones;
+}
+
+
+// grid de expansiones
+
+.gridExpansiones{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: "introduccion" "expansiones" "volver";
+    gap: $espaciado-grande;
+    width: 100%;
+    padding: $espaciado-medio;
+
+    > .tarjetaContenido{
+        grid-area: introduccion;
+    }
+    > .volverInicio{
+        grid-area: volver;
+    }
+}
+
+.parchesDLC{
+    grid-area: expansiones;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $espaciado-grande;
+    list-style: none;
+
+    .tarjetaContenido{
+        height: 100%;
+    }
+}
+// grid de arboles tecnologicos
+
+.gridTechTree{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: "introduccion" "ventajas" "galeria";
+    gap: $espaciado-grande;
+    padding: $espaciado-medio;
+
+    .ventajasYDesventajas{
+        grid-area: ventajas;
+    }
+    .tarjetaContenido{
+        width: 100%;
+        min-width: 0;
+        margin: 0;
+    }
+}
+
+.introduccionTechTree{
+    grid-area: introduccion;
+}
+
+.galeriaTechTree{
+    grid-area: galeria;
+}
+// media query para escritorio
+
+@media (min-width: $breakpoint-desktop){
+
+    .gridIndex{
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "historia civilizaciones"
+            "objetivo civilizaciones";
+        gap: $espaciado-desktop;
+        padding: $espaciado-desktop;
+    }
+
+    .parchesDLC{
+        grid-template-columns: 1fr 1fr;
+        gap: $espaciado-desktop;
+    }
+
+    .gridTechTree{
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "introduccion introduccion"
+            "ventajas galeria";
+        gap: $espaciado-desktop;
+        padding: $espaciado-desktop;
+    }
+}
+

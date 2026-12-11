@@ -1,0 +1,16 @@
+@use "variables" as *;
+
+// centrado de elementos con flexbox
+
+@mixin flex-center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+// bordes de contenedores
+
+@mixin bordes($radio){
+    border: $borde-principal;
+    border-radius: $radio;
+}

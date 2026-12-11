@@ -1,0 +1,159 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+//revisar si se puede hacer un mixin para las tarjetas de contenido
+
+// tarjetas de contenido
+
+.historia, .objetivo, .resumenCivisIndex, .tarjetaContenido{ //revisar si puedo mix las tarjetas    
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+    gap: $espaciado-medio;
+    @include bordes($radio-borde);
+    padding: $espaciado-medio;
+    margin: $espaciado-medio auto;
+    background-color: $fondo-tarjetas;
+
+    p{
+        font-size: 18px;
+        line-height: 1.6;
+        background-color: transparent;
+    }
+}
+.historia{
+    article{
+        display: flex;
+        flex-direction: column;
+        gap: $espaciado-grande;
+    }
+}
+
+// titulos de las tarjetas
+
+.tarjetaContenido h2, .tarjetaContenido h3, .tarjetaContenido h4, .historia h2, .historia h3, .objetivo h2, .objetivo h3, .resumenCivisIndex h2{
+    margin: 0 auto;
+    max-width: 100%;
+    overflow-wrap: break-word;
+}
+
+// tabla de civilizaciones
+
+.tablaCivisIndex{
+    img{
+        display: block;
+        width: 100%;
+        max-width: 640px;
+        height: auto;
+        margin: 0 auto $espaciado-pequeño;
+    }
+    figcaption{
+        color: $color-descripcion;
+        font-size: 1rem;
+        text-align: center;
+        margin-bottom: $espaciado-grande;
+    }
+}
+
+// lista del indice
+
+.listaIndice{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: $espaciado-desktop;
+    margin: $espaciado-medio auto;
+    list-style: none;
+    padding: 0;
+
+    li{
+        color: $color-listas;
+        text-decoration: none;
+        font-size: 18px;
+        @include bordes($radio-borde);
+        padding: $espaciado-grande;
+        background-color: $fondo-tarjetas;
+    }
+}
+
+// listas de las paginas secundarias
+
+.estadisticas, .creadores, .reglas, .ventajasYDesventajas ul{
+    display: flex;
+    flex-direction: column;
+    gap: $espaciado-medio;
+    list-style: none;
+}
+.estadisticas li, .creadores li, .reglas li, .ventajasYDesventajas li{
+    color: $color-listas;
+    font-size: 18px;
+    line-height: 1.5;
+    @include bordes($radio-borde);
+    padding: $espaciado-medio;
+    background-color: $fondo-tarjetas;
+}
+.estadisticas li,
+.ventajasYDesventajas li{
+    text-align: left;
+}
+
+.estadisticas img,
+.tituloCivilizacion img{
+    vertical-align: middle;
+    border-radius: 5px;
+}
+
+.estadisticas li a{
+    display: block;
+    margin-top: 8px;
+}
+
+.creadores{
+    li{
+        font-size: 1.2rem;
+        @include flex-center;
+        flex-wrap: wrap;
+        gap: $espaciado-pequeño;
+    }
+}
+
+// enlaces de las tarjetas
+
+.tarjetaContenido{
+    a{
+        color: $color-enlace;
+        overflow-wrap: anywhere;
+        transition: $transicion;
+
+        &:hover{
+            color: $color-blanco;
+        }
+        &:focus{
+            outline: solid 2px $color-subtitulo;
+        }
+        &:active{
+            color: $color-borde;
+        }
+    }
+}
+
+.tituloCivilizacion{
+    @include flex-center;
+    gap: 12px;
+}
+
+// media query para escritorio
+
+@media (min-width: $breakpoint-desktop){
+
+    .historia, .objetivo, .resumenCivisIndex, .tarjetaContenido{
+        padding: $espaciado-grande;
+        gap: $espaciado-desktop;
+    }
+
+    .listaIndice li{
+        font-size: 24px;
+    }
+}

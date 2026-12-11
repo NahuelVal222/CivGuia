@@ -1,0 +1,55 @@
+// colores principales
+
+$color-borde: #ff0000;
+$color-titulo: #0099ff;
+$color-subtitulo: #d4ff00;
+$color-h3: #8d76f4;
+$color-h4: #f47676;
+$color-parrafo: #ff9f9f;
+$color-enlace: #c0def2;
+$color-listas: #ffebcd;
+$color-descripcion: #f5f5dc;
+$color-copyright: #f5f5f5;
+$color-blanco: #ffffff;
+$color-reproductor: #bfff00;
+$color-active: #8b0000;
+
+// colores de fondo
+
+$fondo-body: #383741;
+$fondo-tarjetas: hsla(240, 7%, 17%, 0.400);
+$fondo-menu: #242329;
+$fondo-hover: hsla(240, 7%, 17%, 0.800);
+$fondo-hover-redes: hsla(240, 7%, 17%, 0.700);
+$fondo-volver: hsla(141, 100%, 73%, 0.194);
+$fondo-despedida: hsla(233, 100%, 73%, 0.194);
+
+// fuentes
+
+$fuente-titulos: "Jim Nightshade", Arial, Helvetica, sans-serif;
+$fuente-menu: "Jim Nightshade", cursive;
+$fuente-contenido: "Agrave Pro", cursive;
+$fuente-secundaria: Arial, Helvetica, sans-serif;
+
+// bordes
+
+$borde-principal: 2px solid $color-borde;
+$radio-borde: 20px;
+$radio-botones: 10px;
+$radio-imagenes: 15px;
+
+// espaciados
+
+$espaciado-pequeño: 10px;
+$espaciado-medio: 15px;
+$espaciado-grande: 20px;
+$espaciado-desktop: 25px;
+
+// transiciones
+
+$transicion: 0.3s;
+
+// breakpoint
+
+$breakpoint-desktop: 1024px;
+$breakpoint-tablet: 768px; // agrego punto intermedio recomendado por el profesor en la correccion de la entrega 4... perdon profes, voy sobre la marcha implementando

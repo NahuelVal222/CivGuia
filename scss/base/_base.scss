@@ -1,0 +1,29 @@
+@use "../utilities/variables" as *;
+
+// reseteo
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+// imagen de fondo
+
+body{
+    background-image: url(../assets/background.jpg);
+    background-position: center;
+    background-color: $fondo-body;
+    text-align: center;
+}
+
+// estilos generales
+
+ul{
+    list-style: none;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+}

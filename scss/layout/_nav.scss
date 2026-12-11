@@ -1,0 +1,156 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+// barra de navegacion
+
+.barraNavegacion{
+    width: 95%;
+    font-size: 18px;
+    @include bordes($radio-borde);
+    padding: 12px;
+    margin: $espaciado-medio auto;
+    background-color: $fondo-tarjetas;
+
+    .container-fluid{
+        gap: $espaciado-medio;
+        padding: 0;
+    }
+
+    .navbar-nav{
+        width: 100%;
+        gap: $espaciado-pequeño;
+        flex-wrap: wrap;
+        justify-content: center;
+        list-style: none;
+    }
+
+    // enlaces
+
+    .nav-link{
+        color: $color-enlace;
+        border: $borde-principal;
+        padding: $espaciado-pequeño;
+        text-decoration: none;
+        font-weight: bold;
+        text-align: center;
+        transition: color $transicion ease,
+        background-color $transicion ease,
+        border-color $transicion ease;
+
+        &[aria-current="page"]{
+            color: $color-subtitulo;
+            text-decoration: underline;
+        }
+        &:hover{
+            color: $color-subtitulo;
+            border-color: $color-subtitulo;
+            background-color: $fondo-hover;
+        }
+        &:active{
+            color: $color-blanco;
+            background-color: $color-active;
+        }
+    }
+
+    // hamburguesa
+
+    .navbar-toggler{
+        color: $color-enlace;
+        @include bordes($radio-botones);
+        padding: 8px;
+        background-color: transparent;
+        transition: background-color $transicion ease,
+        border-color $transicion ease;
+
+        &:hover{
+            background-color: $fondo-body;
+            border-color: $color-subtitulo;
+        }
+        &:active{
+            background-color: $color-active;
+        }
+    }
+
+    // menu lateral
+
+    .drawer:modal{
+        background-color: $fondo-menu;
+        color: $color-enlace;
+        border-left: $borde-principal;
+
+        .drawer-header,
+        .drawer-body{
+            padding: $espaciado-medio;
+        }
+    }
+
+    .drawer-title{
+        color: $color-subtitulo;
+        font-family: $fuente-menu;
+        font-size: 2rem;
+    }
+
+    // focus
+
+    .nav-link:focus,
+    .navbar-toggler:focus,
+    .btn-close:focus{
+        outline: solid 2px $color-subtitulo;
+        outline-offset: 3px;
+    }
+
+    // boton de cierre
+
+    .btn-close{
+        transition: $transicion;
+
+        &:hover{
+            opacity: 0.8;
+        }
+        &:active{
+            opacity: 0.5;
+        }
+    }
+}
+
+// logo de la pagina
+
+.logoJuego{
+    width: 110px;
+    height: auto;
+    transition: filter $transicion ease;
+}
+
+.logosNavbar{
+    display: flex;
+    align-items: center;
+    margin: 0;
+
+    &:hover .logoJuego{
+        filter: brightness(1.2);
+    }
+    &:focus{
+        outline: solid 2px $color-subtitulo;
+        outline-offset: 3px;
+    }
+    &:active .logoJuego{
+        filter: brightness(0.8);
+    }
+}
+
+// media query para escritorio
+
+@media (min-width: $breakpoint-desktop){
+    .barraNavegacion{
+        font-size: 18px;
+        padding: $espaciado-medio;
+
+        .navbar-nav{
+            gap: $espaciado-medio;
+        }
+    }
+
+    .logoJuego{
+        width: 180px;
+    }
+}

@@ -1,0 +1,78 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+// titulo
+
+h1{
+    color: $color-titulo;
+    font-family: $fuente-titulos;
+    font-size: 2.5rem;
+    text-decoration: none;
+    width: fit-content;
+    border-radius: $radio-borde;
+    padding: $espaciado-grande;
+    margin: $espaciado-medio auto;
+    background-color: $fondo-tarjetas;
+}
+
+// subtitulos
+
+h2{
+    color: $color-subtitulo;
+    font-size: 2rem;
+    width: fit-content;
+    border-radius: $radio-borde;
+    padding: $espaciado-grande;
+    margin: $espaciado-medio auto;
+    text-decoration: underline;
+    background-color: $fondo-tarjetas;
+}
+
+h3{
+    color: $color-h3;
+    font-size: 1.5rem;
+    text-decoration: none;
+    list-style: none;
+    width: fit-content;
+    @include bordes($radio-borde);
+    padding: $espaciado-grande;
+    margin: $espaciado-medio auto;
+    background-color: $fondo-tarjetas;
+}
+
+h4{
+    color: $color-h4;
+    font-size: 20px;
+    text-decoration: none;
+    list-style: none;
+    width: fit-content;
+    @include bordes($radio-borde);
+    padding: $espaciado-grande;
+    margin: $espaciado-medio auto;
+    background-color: $fondo-tarjetas;
+}
+
+// parrafos
+
+p{
+    color: $color-parrafo;
+    font-family: $fuente-contenido;
+    font-size: 18px;
+    background-color: $fondo-tarjetas;
+}
+
+// media query para escritorio
+
+@media (min-width: $breakpoint-desktop){
+    h1{
+        font-size: 4.5rem;
+    }
+
+    h2{
+        font-size: 3rem;
+    }
+
+    h3{
+        font-size: 2rem;
+    }
+}

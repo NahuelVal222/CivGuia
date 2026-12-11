@@ -1,0 +1,58 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+
+
+// boton para volver al inicio
+
+.volverInicio{
+    display: flex;
+    flex-direction: column;
+    width: fit-content;
+    justify-content: space-around;
+    gap: $espaciado-desktop;
+    @include bordes($radio-borde);
+    padding: $espaciado-grande;
+    margin: $espaciado-pequeno auto;
+    font-size: 18px;
+    background-color: $fondo-volver;
+
+    a{
+        color: $color-copyright;
+        font-weight: bold;
+        transition: $transicion;
+
+        &:hover{
+            color: $color-subtitulo;
+        }
+        &:focus{
+            outline: solid 2px $color-subtitulo;
+        }
+        &:active{
+            color: $color-borde;
+        }
+    }
+}
+
+
+
+// botones de los carruseles
+
+.botonCarousel{
+    color: $color-enlace;
+    background-color: transparent;
+    @include bordes($radio-botones);
+    padding: $espaciado-pequeno;
+    transition: $transicion;
+
+    &:hover{
+        color: $color-subtitulo;
+        border-color: $color-subtitulo;
+    }
+    &:focus{
+        outline: solid 2px $color-subtitulo;
+    }
+    &:active{
+        background-color: $color-active;
+    }
+}

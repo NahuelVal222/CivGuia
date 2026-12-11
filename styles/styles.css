@@ -1,722 +1,633 @@
-/*
-FUENTES
-
-font-family: "Jim Nightshade", cursive; - Para titulos
-font-family: "Agrave Pro", cursive; - Para contenido
-
-*/
-
-/*  Reseteo */
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-/* Encabezado */
-header figure img{
-    width: 920px;
-    height: 360px;
-    object-fit: fill;
-    display: block;
-    margin: 0 auto;
-}
-header figure figcaption{
-    color: #f5f5dc;
-    font-size: 1rem;
-    text-align: center;
-}
-.reproductor{
-    display: flex;
-    width: fit-content;
-    flex-direction: column;
-    align-items: center;
-    justify-content: space-around;
-    gap: 15px;
-    border: solid 2px #bfff00;
-    border-radius: 20px;
-    padding: 20px;
-    margin: 0 auto;
-    background-color: hsla(240, 7%, 17%, 0.400);
-}
-.reproductor span{
-    font-size: 18px;
-    color: #c0def2;
-}
-/* Imagen de fondo */
-body{
-    background-image: url(../assets/background.jpg);
-    background-position: center;
-    background-color: #383741;
-    text-align: center;
-}
-/* Barra navegacion */
-
-.barraNavegacion{
-    width: 95%;
-    font-size: 18px;
-    border: solid 2px #ff0000;
-    border-radius: 20px;
-    padding: 12px;
-    margin: 15px auto;
-    background-color: hsla(240, 7%, 17%, 0.400);
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-/* contenedor bootstrap */
-
-.barraNavegacion .container-fluid{
-    gap: 15px;
-    padding: 0;
+body {
+  background-image: url(../assets/background.jpg);
+  background-position: center;
+  background-color: #383741;
+  text-align: center;
 }
 
-/* logo imagen */
-
-.logoJuego{
-    width: 110px;
-    height: auto;
-    transition: filter 0.3s ease;
+ul {
+  list-style: none;
 }
 
-.logosNavbar:hover .logoJuego{
-    filter: brightness(1.2);
+img {
+  max-width: 100%;
+  height: auto;
 }
 
-.logosNavbar:focus{
-    outline: solid 2px #d4ff00;
-    outline-offset: 3px;
+h1 {
+  color: #0099ff;
+  font-family: "Jim Nightshade", Arial, Helvetica, sans-serif;
+  font-size: 2.5rem;
+  text-decoration: none;
+  width: fit-content;
+  border-radius: 20px;
+  padding: 20px;
+  margin: 15px auto;
+  background-color: hsla(240, 7%, 17%, 0.4);
 }
 
-.logosNavbar:active .logoJuego{
-    filter: brightness(0.8);
+h2 {
+  color: #d4ff00;
+  font-size: 2rem;
+  width: fit-content;
+  border-radius: 20px;
+  padding: 20px;
+  margin: 15px auto;
+  text-decoration: underline;
+  background-color: hsla(240, 7%, 17%, 0.4);
 }
 
-.logosNavbar{
-    display: flex;
-    align-items: center;
-    margin: 0;
+h3 {
+  color: #8d76f4;
+  font-size: 1.5rem;
+  text-decoration: none;
+  list-style: none;
+  width: fit-content;
+  border: 2px solid #ff0000;
+  border-radius: 20px;
+  padding: 20px;
+  margin: 15px auto;
+  background-color: hsla(240, 7%, 17%, 0.4);
 }
 
-/* enlaces */
-
-.barraNavegacion .navbar-nav{
-    width: 100%;
-    gap: 10px;
-    flex-wrap: wrap;
-    justify-content: center;
-    list-style: none;
+h4 {
+  color: #f47676;
+  font-size: 20px;
+  text-decoration: none;
+  list-style: none;
+  width: fit-content;
+  border: 2px solid #ff0000;
+  border-radius: 20px;
+  padding: 20px;
+  margin: 15px auto;
+  background-color: hsla(240, 7%, 17%, 0.4);
 }
 
-.barraNavegacion .nav-link{
-    color: #c0def2;
-    border: solid 2px #ff0000;
-    padding: 10px;
-    text-decoration: none;
-    font-weight: bold;
-    text-align: center;
-    transition: color 0.3s ease,
-    background-color 0.3s ease,
-    border-color 0.3s ease;
+p {
+  color: #ff9f9f;
+  font-family: "Agrave Pro", cursive;
+  font-size: 18px;
+  background-color: hsla(240, 7%, 17%, 0.4);
 }
 
-/* indicador de pagina actual */
-
-.barraNavegacion .nav-link[aria-current="page"]{
-    color: #d4ff00;
-    text-decoration: underline;
-}
-
-/* hamburguesa */
-
-.barraNavegacion .navbar-toggler{
-    color: #c0def2;
-    border: solid 2px #ff0000;
-    border-radius: 10px;
-    padding: 8px;
-    background-color: transparent;
-    transition: background-color 0.3s ease,
-    border-color 0.3s ease;
-}
-
-/* menu lateral(pantallas chicas) */
-
-.barraNavegacion .drawer:modal{
-    background-color: #242329;
-    color: #c0def2;
-    border-left: solid 2px #ff0000;
-}
-
-.barraNavegacion .drawer:modal .drawer-header,
-.barraNavegacion .drawer:modal .drawer-body{
-    padding: 15px;
-}
-
-.barraNavegacion .drawer-title{
-    color: #d4ff00;
-    font-family: "Jim Nightshade", cursive;
+@media (min-width: 1024px) {
+  h1 {
+    font-size: 4.5rem;
+  }
+  h2 {
+    font-size: 3rem;
+  }
+  h3 {
     font-size: 2rem;
+  }
+}
+header figure img {
+  width: 920px;
+  height: 360px;
+  object-fit: fill;
+  display: block;
+  margin: 0 auto;
+}
+header figure figcaption {
+  color: #f5f5dc;
+  font-size: 1rem;
+  text-align: center;
 }
 
-/* hover cuando se pasa arriba el mouse */
-
-.barraNavegacion .nav-link:hover{
-    color: #d4ff00;
-    border-color: #d4ff00;
-    background-color: hsla(240, 7%, 17%, 0.800);
+.reproductor {
+  display: flex;
+  width: fit-content;
+  max-width: 95%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  gap: 15px;
+  border: solid 2px #bfff00;
+  border-radius: 20px;
+  padding: 20px;
+  margin: 0 auto;
+  background-color: hsla(240, 7%, 17%, 0.4);
+}
+.reproductor span {
+  font-size: 18px;
+  color: #c0def2;
+}
+.reproductor audio {
+  max-width: 100%;
 }
 
-/* focus para la seleccion */
-
+@media (min-width: 1024px) {
+  .reproductor span {
+    font-size: 24px;
+  }
+}
+.barraNavegacion {
+  width: 95%;
+  font-size: 18px;
+  border: 2px solid #ff0000;
+  border-radius: 20px;
+  padding: 12px;
+  margin: 15px auto;
+  background-color: hsla(240, 7%, 17%, 0.4);
+}
+.barraNavegacion .container-fluid {
+  gap: 15px;
+  padding: 0;
+}
+.barraNavegacion .navbar-nav {
+  width: 100%;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  list-style: none;
+}
+.barraNavegacion .nav-link {
+  color: #c0def2;
+  border: 2px solid #ff0000;
+  padding: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  text-align: center;
+  transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease;
+}
+.barraNavegacion .nav-link[aria-current=page] {
+  color: #d4ff00;
+  text-decoration: underline;
+}
+.barraNavegacion .nav-link:hover {
+  color: #d4ff00;
+  border-color: #d4ff00;
+  background-color: hsla(240, 7%, 17%, 0.8);
+}
+.barraNavegacion .nav-link:active {
+  color: #ffffff;
+  background-color: #8b0000;
+}
+.barraNavegacion .navbar-toggler {
+  color: #c0def2;
+  border: 2px solid #ff0000;
+  border-radius: 10px;
+  padding: 8px;
+  background-color: transparent;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+.barraNavegacion .navbar-toggler:hover {
+  background-color: #383741;
+  border-color: #d4ff00;
+}
+.barraNavegacion .navbar-toggler:active {
+  background-color: #8b0000;
+}
+.barraNavegacion .drawer:modal {
+  background-color: #242329;
+  color: #c0def2;
+  border-left: 2px solid #ff0000;
+}
+.barraNavegacion .drawer:modal .drawer-header,
+.barraNavegacion .drawer:modal .drawer-body {
+  padding: 15px;
+}
+.barraNavegacion .drawer-title {
+  color: #d4ff00;
+  font-family: "Jim Nightshade", cursive;
+  font-size: 2rem;
+}
 .barraNavegacion .nav-link:focus,
 .barraNavegacion .navbar-toggler:focus,
-.barraNavegacion .btn-close:focus{
-    outline: solid 2px #d4ff00;
-    outline-offset: 3px;
+.barraNavegacion .btn-close:focus {
+  outline: solid 2px #d4ff00;
+  outline-offset: 3px;
+}
+.barraNavegacion .btn-close {
+  transition: 0.3s;
+}
+.barraNavegacion .btn-close:hover {
+  opacity: 0.8;
+}
+.barraNavegacion .btn-close:active {
+  opacity: 0.5;
 }
 
-/* active para el click */
-
-.barraNavegacion .nav-link:active{
-    color: #ffffff;
-    background-color: #8b0000;
+.logoJuego {
+  width: 110px;
+  height: auto;
+  transition: filter 0.3s ease;
 }
 
-.barraNavegacion .navbar-toggler:hover{
-    background-color: #383741;
-    border-color: #d4ff00;
+.logosNavbar {
+  display: flex;
+  align-items: center;
+  margin: 0;
+}
+.logosNavbar:hover .logoJuego {
+  filter: brightness(1.2);
+}
+.logosNavbar:focus {
+  outline: solid 2px #d4ff00;
+  outline-offset: 3px;
+}
+.logosNavbar:active .logoJuego {
+  filter: brightness(0.8);
 }
 
-.barraNavegacion .navbar-toggler:active{
-    background-color: #8b0000;
+@media (min-width: 1024px) {
+  .barraNavegacion {
+    font-size: 18px;
+    padding: 15px;
+  }
+  .barraNavegacion .navbar-nav {
+    gap: 15px;
+  }
+  .logoJuego {
+    width: 180px;
+  }
+}
+footer {
+  text-align: center;
+  padding: 20px 0;
 }
 
-/*  Titulo    */
-h1{
-    color: #0099ff;
-    font-family: "Jim Nightshade", Arial, Helvetica, sans-serif;
-    font-size: 2.5rem;
-    text-decoration: none;
-    width: fit-content;
-    border-radius: 20px;
-    padding: 20px;
-    margin: 15px auto;
-    background-color: hsla(240, 7%, 17%, 0.400);
+.copyright {
+  display: flex;
+  flex-direction: column;
+  width: fit-content;
+  align-items: center;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  color: #f5f5f5;
+  background-color: hsla(240, 7%, 17%, 0.4);
+  margin: 5px auto;
+  padding: 5px 10px;
 }
 
-/* Subtitulos */
-h2{
-    color: #d4ff00;
-    font-size: 2rem;
-    width: fit-content;
-    border-radius: 20px;
-    padding: 20px;
-    margin: 15px auto;
-    text-decoration: underline;
-    background-color: hsla(240, 7%, 17%, 0.400);
+.listaRedes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  list-style: none;
+  margin: 15px 0 0 0;
+  padding: 0;
 }
-h3{
-    color: #8d76f4;
-    font-size: 1.5rem;
-    text-decoration: none;
-    list-style: none;
-    width: fit-content;
-    border: solid 2px #ff0000;
-    border-radius: 20px;
-    padding: 20px;
-    margin: 15px auto;
-    background-color: hsla(240, 7%, 17%, 0.400);
+.listaRedes li {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
 }
-h4{
-    color: #f47676;
-    font-size: 20px;
-    text-decoration: none;
-    list-style: none;
-    width: fit-content;
-    border: solid 2px #ff0000;
-    border-radius: 20px;
-    padding: 20px;
-    margin: 15px auto;
-    background-color: hsla(240, 7%, 17%, 0.400);
+.listaRedes li a {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  color: #c0def2;
+  background-color: hsla(240, 7%, 17%, 0.4);
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 15px;
+  transition: 0.3s;
+}
+.listaRedes li a:hover {
+  color: #ffffff;
+  background-color: hsla(240, 7%, 17%, 0.7);
+}
+.listaRedes li a:focus {
+  outline: solid 2px #d4ff00;
+}
+.listaRedes li a:active {
+  color: #ff0000;
+}
 
+.despedida {
+  display: flex;
+  flex-direction: column;
+  width: fit-content;
+  justify-content: space-around;
+  gap: 25px;
+  border: 2px solid #ff0000;
+  border-radius: 20px;
+  padding: 20px;
+  margin: 10px auto;
+  color: #ff9f9f;
+  font-size: 18px;
+  text-decoration: underline;
+  background-color: hsla(233, 100%, 73%, 0.194);
 }
 
-/* Contenido */
+@media (min-width: 1024px) {
+  .copyright {
+    font-size: 24px;
+  }
+  .listaRedes li a {
+    font-size: 24px;
+    padding: 12px;
+  }
+}
+.gridIndex {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-areas: "historia" "objetivo" "civilizaciones";
+  gap: 20px;
+  width: 100%;
+  padding: 15px;
+}
+
+.historia {
+  grid-area: historia;
+}
+
+.objetivo {
+  grid-area: objetivo;
+}
+
+.resumenCivisIndex {
+  grid-area: civilizaciones;
+}
+
+.gridExpansiones {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-areas: "introduccion" "expansiones" "volver";
+  gap: 20px;
+  width: 100%;
+  padding: 15px;
+}
+.gridExpansiones > .tarjetaContenido {
+  grid-area: introduccion;
+}
+.gridExpansiones > .volverInicio {
+  grid-area: volver;
+}
+
+.parchesDLC {
+  grid-area: expansiones;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  list-style: none;
+}
+.parchesDLC .tarjetaContenido {
+  height: 100%;
+}
+
+.gridTechTree {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-areas: "introduccion" "ventajas" "galeria";
+  gap: 20px;
+  padding: 15px;
+}
+.gridTechTree .ventajasYDesventajas {
+  grid-area: ventajas;
+}
+.gridTechTree .tarjetaContenido {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+}
+
+.introduccionTechTree {
+  grid-area: introduccion;
+}
+
+.galeriaTechTree {
+  grid-area: galeria;
+}
+
+@media (min-width: 1024px) {
+  .gridIndex {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: "historia civilizaciones" "objetivo civilizaciones";
+    gap: 25px;
+    padding: 25px;
+  }
+  .parchesDLC {
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+  }
+  .gridTechTree {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: "introduccion introduccion" "ventajas galeria";
+    gap: 25px;
+    padding: 25px;
+  }
+}
+.historia, .objetivo, .resumenCivisIndex, .tarjetaContenido {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
+  gap: 15px;
+  border: 2px solid #ff0000;
+  border-radius: 20px;
+  padding: 15px;
+  margin: 15px auto;
+  background-color: hsla(240, 7%, 17%, 0.4);
+}
+.historia p, .objetivo p, .resumenCivisIndex p, .tarjetaContenido p {
+  font-size: 18px;
+  line-height: 1.6;
+  background-color: transparent;
+}
+
+.historia article {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.tarjetaContenido h2, .tarjetaContenido h3, .tarjetaContenido h4, .historia h2, .historia h3, .objetivo h2, .objetivo h3, .resumenCivisIndex h2 {
+  margin: 0 auto;
+  max-width: 100%;
+  overflow-wrap: break-word;
+}
+
+.tablaCivisIndex img {
+  display: block;
+  margin: 0 auto 10px;
+}
+.tablaCivisIndex figcaption {
+  color: #f5f5dc;
+  font-size: 1rem;
+  text-align: center;
+  margin-bottom: 20px;
+}
 
 .listaIndice {
-    display: flex;
-    flex-direction: row; 
-    flex-wrap: wrap;
-    justify-content: center; 
-    gap: 25px;
-    margin: 15px auto;
-    list-style: none;
-    padding: 0;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin: 15px auto;
+  list-style: none;
+  padding: 0;
 }
 .listaIndice li {
-    color: #ffebcd;
-    text-decoration: none;
-    font-size: 18px;
-    border: solid 2px #ff0000;
-    border-radius: 20px;
-    padding: 20px;
-    background-color: hsla(240, 7%, 17%, 0.400);
-}
-p {
-    color: #ff9f9f;
-    font-family: "Agrave Pro", cursive;
-    font-size: 18px;
-    background-color: hsla(240, 7%, 17%, 0.400); 
-}
-ul{
-    list-style: none;
+  color: #ffebcd;
+  text-decoration: none;
+  font-size: 18px;
+  border: 2px solid #ff0000;
+  border-radius: 20px;
+  padding: 20px;
+  background-color: hsla(240, 7%, 17%, 0.4);
 }
 
-.historia, .objetivo, .resumenCivisIndex, .tarjetaContenido{
-    
-    /* adaptado al grid */
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-    min-width: 0;
-    gap: 15px;
-    border: solid 2px #ff0000;
-    border-radius: 20px;
-    padding: 15px;
-    margin: 15px auto;
-    background-color: hsla(240, 7%, 17%, 0.400);
-}
-.historia article{
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-}
-.tablaCivisIndex figcaption{
-    color: #f5f5dc;
-    font-size: 1rem;
-    text-align: center;
-    margin-bottom: 20px;
+.estadisticas, .creadores, .reglas, .ventajasYDesventajas ul {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  list-style: none;
 }
 
-/* Tarjetas y listas de las páginas secundarias */
-.tarjetaContenido p, .historia p, .objetivo p, .resumenCivisIndex p{
-    font-size: 18px;
-    line-height: 1.6;
-    background-color: transparent;
-}
-
-.tarjetaContenido h2, .tarjetaContenido h3, .tarjetaContenido h4, .historia h2, .historia h3, .objetivo h2, .objetivo h3, .resumenCivisIndex h2{
-    margin: 0 auto;
-    max-width: 100%;
-    overflow-wrap: break-word;
-}
-
-.estadisticas, .creadores, .reglas, .ventajasYDesventajas ul{
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-    list-style: none;
-}
-
-.estadisticas li, .creadores li, .reglas li, .ventajasYDesventajas li{
-    color: #ffebcd;
-    font-size: 18px;
-    line-height: 1.5;
-    border: solid 2px #ff0000;
-    border-radius: 20px;
-    padding: 15px;
-    background-color: hsla(240, 7%, 17%, 0.400);
+.estadisticas li, .creadores li, .reglas li, .ventajasYDesventajas li {
+  color: #ffebcd;
+  font-size: 18px;
+  line-height: 1.5;
+  border: 2px solid #ff0000;
+  border-radius: 20px;
+  padding: 15px;
+  background-color: hsla(240, 7%, 17%, 0.4);
 }
 
 .estadisticas li,
-.ventajasYDesventajas li{
-    text-align: left;
+.ventajasYDesventajas li {
+  text-align: left;
 }
 
 .estadisticas img,
-.tituloCivilizacion img{
-    vertical-align: middle;
-    border-radius: 5px;
+.tituloCivilizacion img {
+  vertical-align: middle;
+  border-radius: 5px;
 }
 
-.estadisticas li a{
-    display: block;
-    margin-top: 8px;
+.estadisticas li a {
+  display: block;
+  margin-top: 8px;
 }
 
-.creadores li{
-    font-size: 1.2rem;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
+.creadores li {
+  font-size: 1.2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
 }
 
-.tarjetaContenido a{
-    color: #c0def2;
-    overflow-wrap: anywhere;
+.tarjetaContenido a {
+  color: #c0def2;
+  overflow-wrap: anywhere;
+  transition: 0.3s;
+}
+.tarjetaContenido a:hover {
+  color: #ffffff;
+}
+.tarjetaContenido a:focus {
+  outline: solid 2px #d4ff00;
+}
+.tarjetaContenido a:active {
+  color: #ff0000;
 }
 
-.tarjetaContenido a:hover{
-    color: #ffffff;
+.tituloCivilizacion {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
 }
 
-.tituloCivilizacion{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-}
-
-/* Expansiones: las mismas tarjetas que en el inicio */
-.parchesDLC{
-    list-style: none;
-}
-
-/*  footer  */
-
-footer {
-    text-align: center;
-    padding: 20px 0;
-}
-.copyright {
-    display: flex;
-    flex-direction: column;
-    width: fit-content;
-    align-items: center;
-    text-align: center;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 16px;
-    color: #f5f5f5;
-    background-color: hsla(240, 7%, 17%, 0.400);
-    margin: 5px auto;
-    padding: 5px 10px;
-}
-.listaRedes {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: 25px;
-    list-style: none;
-    margin: 15px 0 0 0;
-    padding: 0;
-}
-.listaRedes li{
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-}
-.listaRedes li a {
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 16px;
-    color: #c0def2;
-    background-color: hsla(240, 7%, 17%, 0.400);
-    text-decoration: none;
-    font-weight: bold;
-    padding: 8px 15px;
-}
-.listaRedes li a:hover {
-    color: #ffffff;
-    background-color: hsla(240, 7%, 17%, 0.700);
-}
-.despedida{
-    display: flex;
-    color: #ff0000;
-    font-size: 18px;
-    text-decoration: underline;
-    background-color: hsla(240, 7%, 17%, 0.400); 
-}
-.volverInicio{
-    display: flex;
-    flex-direction: column;
-    width:fit-content;
-    justify-content: space-around;
-    gap: 25px;
-    border: solid 2px #ff0000;
-    border-radius: 20px;
+@media (min-width: 1024px) {
+  .historia, .objetivo, .resumenCivisIndex, .tarjetaContenido {
     padding: 20px;
-    margin: 10px auto;
-    font-size: 18px;
-    background-color: hsla(141, 100%, 73%, 0.194);
-}
-
-/* Imágenes y elementos que se adaptan al espacio disponible */
-img{
-    max-width: 100%;
-    height: auto;
-}
-.tablaCivisIndex img{
-    display: block;
-    margin: 0 auto 10px;
-}
-.reproductor{
-    max-width: 95%;
-}
-.reproductor audio{
-    max-width: 100%;
-}
-.volverInicio a{
-    color: #f5f5f5;
-    font-weight: bold;
-}
-.volverInicio a:hover{
-    color: #d4ff00;
-}
-.despedida{
-    display: flex;
-    flex-direction: column;
-    width:fit-content;
-    justify-content: space-around;
     gap: 25px;
-    border: solid 2px #ff0000;
-    border-radius: 20px;
-    padding: 20px;
-    margin: 10px auto;
-    color: #ff9f9f;
-    font-size: 18px;
-    background-color: hsla(233, 100%, 73%, 0.194);
+  }
+  .listaIndice li {
+    font-size: 24px;
+  }
 }
-/* para el carrusel del index, asi no se deforma la pagina con las img */
-
-.imagenesGraficos{
-    width: 100%;
-    text-align: center;
+.volverInicio {
+  display: flex;
+  flex-direction: column;
+  width: fit-content;
+  justify-content: space-around;
+  gap: 25px;
+  border: 2px solid #ff0000;
+  border-radius: 20px;
+  padding: 20px;
+  margin: 10px auto;
+  font-size: 18px;
+  background-color: hsla(141, 100%, 73%, 0.194);
 }
-.imagenesGraficos figcaption{
-    color: #f5f5dc;
-    font-size: 18px;
+.volverInicio a {
+  color: #f5f5f5;
+  font-weight: bold;
+  transition: 0.3s;
 }
-
-.carousel-item img{
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    object-fit: contain;
-    border: solid 2px #ff0000;
-    border-radius: 15px;
+.volverInicio a:hover {
+  color: #d4ff00;
 }
-
-.controlesCarousel{
-    display: flex;
-    justify-content: center;
-    gap: 15px;
-    padding: 10px;
+.volverInicio a:focus {
+  outline: solid 2px #d4ff00;
 }
-
-.botonCarousel{
-    color: #c0def2;
-    background-color: transparent;
-    border: solid 2px #ff0000;
-    border-radius: 10px;
-    padding: 10px;
-    transition: 0.3s;
+.volverInicio a:active {
+  color: #ff0000;
 }
 
-.botonCarousel:hover{
-    color: #d4ff00;
-    border-color: #d4ff00;
+.botonCarousel {
+  color: #c0def2;
+  background-color: transparent;
+  border: 2px solid #ff0000;
+  border-radius: 10px;
+  padding: 10px;
+  transition: 0.3s;
+}
+.botonCarousel:hover {
+  color: #d4ff00;
+  border-color: #d4ff00;
+}
+.botonCarousel:focus {
+  outline: solid 2px #d4ff00;
+}
+.botonCarousel:active {
+  background-color: #8b0000;
 }
 
-.botonCarousel:focus{
-    outline: solid 2px #d4ff00;
+.imagenesGraficos {
+  width: 100%;
+  text-align: center;
+}
+.imagenesGraficos figcaption {
+  color: #f5f5dc;
+  font-size: 18px;
 }
 
-.botonCarousel:active{
-    background-color: #8b0000;
+.carousel-item img {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: contain;
+  border: 2px solid #ff0000;
+  border-radius: 15px;
 }
 
-/* carrusel de arboles tecnologicos */
-
-#carouselTecnologias img{
-    width: auto;
-    max-width: 100%;
-    height: auto;
-    max-height: 480px;
-    aspect-ratio: auto;
+.controlesCarousel {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding: 10px;
 }
 
-/* aplicando grid en el index*/
-
-.gridIndex{
-    display: grid;
-    grid-template-columns: 1fr;
-    grid-template-areas: "historia" "objetivo" "civilizaciones";
-
-    gap: 20px;
-    width: 100%;
-    padding: 15px;
-}
-.historia{
-    grid-area: historia;
-}
-.objetivo{
-    grid-area: objetivo;
-}
-.resumenCivisIndex{
-    grid-area: civilizaciones;
-}
-
-/* aplicando grid en expansiones.html*/
-
-.gridExpansiones{
-    display: grid;
-    grid-template-columns: 1fr;
-    grid-template-areas: "introduccion" "expansiones" "volver";
-
-    gap: 20px;
-    width: 100%;
-    padding: 15px;
-}
-
-.gridExpansiones > .tarjetaContenido{
-    grid-area: introduccion;
-}
-.parchesDLC{
-    grid-area: expansiones;
-    display: grid;
-    grid-template-columns: 1fr;
-    
-    gap: 20px;
-    list-style: none;
-}
-.gridExpansiones > .volverInicio{
-    grid-area: volver;
-}
-.parchesDLC .tarjetaContenido{
-    height: 100%;
-}
-/* grid en el techtree.html */
-.gridTechTree{
-    display: grid;
-    grid-template-columns: 1fr;
-    grid-template-areas: "introduccion" "ventajas" "galeria";
-
-    gap: 20px;
-    padding: 15px;
-}
-.introduccionTechTree{
-    grid-area: introduccion;
-}
-.gridTechTree .ventajasYDesventajas{
-    grid-area: ventajas;
-}
-
-.galeriaTechTree{
-    grid-area: galeria;
-}
-
-.gridTechTree .tarjetaContenido{
-    width: 100%;
-    min-width: 0;
-    margin: 0;
-}
-
-/* interecciones para los enlaces */
-
-.tarjetaContenido a,
-.listaRedes li a,
-.volverInicio a,
-.barraNavegacion .btn-close{
-    transition: 0.3s;
-}
-
-.tarjetaContenido a:focus,
-.listaRedes li a:focus,
-.volverInicio a:focus{
-    outline: solid 2px #d4ff00;
-}
-
-.tarjetaContenido a:active,
-.listaRedes li a:active,
-.volverInicio a:active{
-    color: #ff0000;
-}
-
-.barraNavegacion .btn-close:hover{
-    opacity: 0.8;
-}
-
-.barraNavegacion .btn-close:active{
-    opacity: 0.5;
-}
-
-/* media query para el escritorio */
-
-@media (min-width: 1024px){
-
-    /* titulos */
-
-    h1{
-        font-size: 4.5rem;
-    }
-
-    h2{
-        font-size: 3rem;
-    }
-
-    h3{
-        font-size: 2rem;
-    }
-
-    /* navBar */
-
-    .barraNavegacion{
-        font-size: 18px;
-        padding: 15px;
-    }
-
-    .logoJuego{
-        width: 180px;
-    }
-
-    .barraNavegacion .navbar-nav{
-        gap: 15px;
-    }
-
-    /* grid del index */
-
-    .gridIndex{
-        grid-template-columns: 1fr 1fr;
-        grid-template-areas:
-            "historia civilizaciones"
-            "objetivo civilizaciones";
-        gap: 25px;
-        padding: 25px;
-    }
-
-    /* grid en expansiones */
-
-    .parchesDLC{
-        grid-template-columns: 1fr 1fr;
-        gap: 25px;
-    }
-
-    /* grid del techtree */
-
-    .gridTechTree{
-        grid-template-columns: 1fr 1fr;
-        grid-template-areas:
-            "introduccion introduccion"
-            "ventajas galeria";
-        gap: 25px;
-        padding: 25px;
-    }
-
-    /* tarjetas de contenido index y expansiones */
- 
-    .historia, .objetivo, .resumenCivisIndex, .tarjetaContenido{
-        padding: 20px;
-        gap: 25px;
-    }
-
-    /* para los listados */
-
-    .listaIndice li, .copyright, .reproductor span{
-        font-size: 24px;
-    }
-
-    .listaRedes li a{
-        font-size: 24px;
-        padding: 12px;
-    }
+#carouselTecnologias img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 480px;
+  aspect-ratio: auto;
 }

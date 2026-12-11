@@ -1,0 +1,43 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+// carrusel de imagenes
+
+.imagenesGraficos{
+    width: 100%;
+    text-align: center;
+
+    figcaption{
+        color: $color-descripcion;
+        font-size: 18px;
+    }
+}
+
+.carousel-item{
+    img{
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        object-fit: contain;
+        @include bordes($radio-imagenes);
+    }
+}
+
+.controlesCarousel{
+    display: flex;
+    justify-content: center;
+    gap: $espaciado-medio;
+    padding: $espaciado-pequeno;
+}
+
+// carrusel de arboles tecnologicos
+
+#carouselTecnologias{
+    img{
+        width: auto;
+        max-width: 100%;
+        height: auto;
+        max-height: 480px;
+        aspect-ratio: auto;
+    }
+}
+

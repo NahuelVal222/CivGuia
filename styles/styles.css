@@ -585,6 +585,31 @@ img{
 .parchesDLC .tarjetaContenido{
     height: 100%;
 }
+/* grid en el techtree.html */
+.gridTechTree{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: "introduccion" "ventajas" "galeria";
+
+    gap: 20px;
+    padding: 15px;
+}
+.introduccionTechTree{
+    grid-area: introduccion;
+}
+.gridTechTree .ventajasYDesventajas{
+    grid-area: ventajas;
+}
+
+.galeriaTechTree{
+    grid-area: galeria;
+}
+
+.gridTechTree .tarjetaContenido{
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+}
 
 /* interecciones para los enlaces */
 
@@ -664,6 +689,17 @@ img{
     .parchesDLC{
         grid-template-columns: 1fr 1fr;
         gap: 25px;
+    }
+
+    /* grid del techtree */
+
+    .gridTechTree{
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "introduccion introduccion"
+            "ventajas galeria";
+        gap: 25px;
+        padding: 25px;
     }
 
     /* tarjetas de contenido index y expansiones */

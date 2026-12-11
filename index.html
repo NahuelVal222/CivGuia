@@ -4,7 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content=" width=device-width, initial-scale=1.0">
     <meta name="author" content="Nahuel Valentín">
+    <!--Bootstrap-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <!--CSS-->
     <link rel="stylesheet" href="./styles/styles.css">
+    <!--Fuentes-->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Firjar:wght@100..800&family=Jim+Nightshade&display=swap" rel="stylesheet">
@@ -23,17 +27,57 @@
             <span>Qué nostalgia, ¿no?</span>
         </div>
         <h1 class="titulo">Inicio | Civguia: Age of Empires II: Definitive Edition</h1>
-        <nav class="barraNavegacion">
-            <img src="./assets/logoJuego.jpeg" alt="Logo oficial de Age of Empires II: Definitive Edition" width="240">
-            <img src="./assets/logopagina2.jpg" alt="Logo de la página" width="55" height="55">
-            <ul>
-                <li><a href="#" aria-current="page">Inicio</a></li>
-                <li><a href="./pages/civilizaciones.html">Civilizaciones</a></li>
-                <li><a href="./pages/techtree.html">Árboles tecnológicos</a></li>
-                <li><a href="./pages/expansiones.html">Historial de expansiones (DLC)</a></li>
-                <li><a href="./pages/comunidad.html">Comunidad</a></li>
-            </ul>
-            <img src="./assets/logopagina.png" alt="Logo de la página" width="55" height="55">
+
+        <!-- navbar usando bootstrap -->
+        <nav class="navbar xl:navbar-expand barraNavegacion" data-bs-theme="dark">
+            <div class="container-fluid">
+
+                <!-- Logos -->
+                <a class="navbar-brand logosNavbar" href="./index.html">
+                    <img class="logoJuego"
+                        src="./assets/logoJuego.jpeg"
+                        alt="Logo oficial de Age of Empires II">
+                </a>
+
+                <!--hamburguesa-->
+                <button class="btn-icon navbar-toggler"
+                    type="button"
+                    data-bs-toggle="drawer"
+                    data-bs-target="#menuNavegacion"
+                    aria-controls="menuNavegacion"
+                    aria-label="Abrir menú de navegación">
+
+                    <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                </button>
+
+                <!-- menu-->
+                <dialog class="drawer drawer-end"
+                    id="menuNavegacion"
+                    aria-labelledby="tituloMenu">
+
+                    <div class="drawer-header">
+                        <h5 class="drawer-title" id="tituloMenu">
+                            Civguia - Menú
+                        </h5>
+
+                        <button class="btn-close"
+                            type="button"
+                            data-bs-dismiss="drawer"
+                            aria-label="Cerrar menú">
+                        </button>
+                    </div>
+
+                    <div class="drawer-body">
+                        <ul class="navbar-nav">
+                            <li class="nav-item"><a class="nav-link active" href="./index.html" aria-current="page">Inicio</a></li>
+                            <li class="nav-item"><a class="nav-link" href="./pages/civilizaciones.html">Civilizaciones</a></li>
+                            <li class="nav-item"><a class="nav-link" href="./pages/techtree.html">Árboles tecnológicos</a></li>
+                            <li class="nav-item"><a class="nav-link" href="./pages/expansiones.html">Historial de expansiones (DLC)</a></li>
+                            <li class="nav-item"><a class="nav-link" href="./pages/comunidad.html">Comunidad</a></li>
+                        </ul>
+                    </div>
+                </dialog>
+            </div>
         </nav>
     </header>
     <main class="gridIndex">
@@ -43,7 +87,73 @@
             <article>
                 <p>Age of Empires II se lanzó originalmente en 1999 y llevó a los jugadores a construir civilizaciones y librar batallas ambientadas en la Edad Media. Tras recibir expansiones y una edición en alta definición, en 2019 llegó Age of Empires II: Definitive Edition, una versión remasterizada con gráficos 4K, banda sonora renovada y contenido adicional. Desde entonces, nuevas expansiones han seguido ampliando sus civilizaciones y campañas.</p>
                 <p>El juego aumentó notablemente su popularidad gracias a la creciente escena competitiva, en la cual se han llevado a cabo diversos torneos por cuantiosas sumas de dinero.</p>
-                <p>En este sitio trataremos de buscar el punto fuerte de cada estilo de juego basándonos en las civilizaciones y las estrategias que permite cada una.</p>
+                <p>En este sitio trataremos de buscar el punto fuerte de cada estilo de juego basándonos en las civilizaciones y las estrategias que permite cada una.</p>            
+            </article>
+
+            <!-- bootstrap index para carrusel -->
+
+            <article class="imagenesGraficos">
+
+                <h4>Evolución gráfica de Age of Empires II</h4>
+
+                <div id="carouselHistoria" class="carousel slide">
+
+
+
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <figure>
+                                <img src="./assets/aoe2aok1999.jpg" alt="Age of Empires II en su lanzamiento de 1999">
+                                <figcaption>The Age of Kings (1999)</figcaption>
+                            </figure>
+                        </div>
+                        <div class="carousel-item">
+                            <figure>
+                                <img src="./assets/aoe2tc2000.jpg" alt="Expansión The Conquerors del año 2000">
+                                <figcaption>The Conquerors (2000)</figcaption>
+                            </figure>
+                        </div>
+                        <div class="carousel-item">
+                            <figure>
+                                <img src="./assets/aoe2hd2013.jpg" alt="Age of Empires II HD Edition de 2013">
+                                <figcaption>HD Edition (2013)</figcaption>
+                            </figure>
+                        </div>
+                        <div class="carousel-item">
+                            <figure>
+                                <img src="./assets/aoe2de2019.jpg" alt="Age of Empires II Definitive Edition de 2019">
+                                <figcaption>Definitive Edition (2019)</figcaption>
+                            </figure>
+                        </div>
+                    </div>
+
+                    <!-- botones del carrusel -->
+
+                    <div class="controlesCarousel">
+
+                        <button class="btn-icon botonCarousel"
+                            type="button"
+                            data-bs-target="#carouselHistoria"
+                            data-bs-slide="prev"
+                            aria-label="Imagen anterior">
+
+                            <span class="carousel-icon-prev"
+                                aria-hidden="true"></span>
+
+                        </button>
+
+                        <button class="btn-icon botonCarousel"
+                            type="button"
+                            data-bs-target="#carouselHistoria"
+                            data-bs-slide="next"
+                            aria-label="Imagen siguiente">
+
+                            <span class="carousel-icon-next"
+                                aria-hidden="true"></span>
+
+                        </button>
+                    </div>
+                </div>
             </article>
         </section>
         <section class="objetivo">
@@ -64,7 +174,13 @@
                 <figcaption>Imagen con todas las civilizaciones de Age of Empires II: Definitive Edition.</figcaption>
             </figure>
 
-            <p>A día de hoy, Age of Empires II: Definitive Edition, al que en adelante llamaremos AOE2, cuenta con 64 civilizaciones utilizables en partidas clasificatorias. Cada una tiene un estilo de juego diferente, así que hay al menos una para cada tipo de jugador.</p>
+            <p>Actualmente, Age of Empires II: Definitive Edition, al que de aquí en adelante llamaremos AOE2, cuenta con 64 civilizaciones disponibles para disputar partidas clasificatorias.</p>
+            <p>Cada civilización posee características únicas, unidades especiales, bonificaciones y estilos de juego que la diferencian del resto. Algunas destacan por su poderío militar, otras por su desarrollo económico y otras por su capacidad defensiva.</p>
+            <p>Esta diversidad permite que cada jugador encuentre una civilización que se adapte a sus preferencias y estrategias.</p>
+            <p>En esta sección podrás explorar las distintas civilizaciones de AOE2, conocer sus principales características y descubrir cuál se adapta mejor a tu forma de jugar.</p>
+            <h3>Un par de ejemplos, orientadas al uso de las civis</h3>
+            <p>Imaginá comenzar una partida con los francos, preparando una ofensiva de exploradores para presionar a tu rival desde los primeros minutos y evolucionar hacia un poderoso ejército de caballeros. O quizás prefieras jugar con los britanos, aprovechando el alcance de sus arqueros para debilitar al enemigo antes de que pueda acercarse a tus tropas. Si lo tuyo son los enfrentamientos prolongados, los godos ofrecen la posibilidad de desplegar enormes ejércitos de infantería capaces de mantener una presión constante. Cada civilización plantea desafíos y oportunidades diferentes, haciendo que ninguna partida sea exactamente igual a la anterior.</p>
+        
         </section>
     </main>
 
@@ -76,5 +192,9 @@
             <li><img src="./assets/instagram.png" alt="Icono de Instagram" width="45" height="45"><a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Síguenos en nuestro Instagram</a></li>
         </ul>
     </footer>
+
+    <!--Bootstrap-->
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+
 </body>
 </html>

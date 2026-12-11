@@ -52,56 +52,152 @@ body{
 /* Barra navegacion */
 
 .barraNavegacion{
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 25px;
-    list-style: none;
+    width: 95%;
     font-size: 18px;
-    width: fit-content;
-    max-width: 95%;
-    justify-content: center;
     border: solid 2px #ff0000;
     border-radius: 20px;
-    padding: 20px;
-    margin: 20px auto;
+    padding: 12px;
+    margin: 15px auto;
     background-color: hsla(240, 7%, 17%, 0.400);
 }
 
-.barraNavegacion ul{
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
+/* contenedor bootstrap */
+
+.barraNavegacion .container-fluid{
     gap: 15px;
-}
-.barraNavegacion ul li{
-    border: solid 2px #ff0000;
-    align-content: center;
-    padding: 10px;
+    padding: 0;
 }
 
-.barraNavegacion a {
-  text-decoration: none;
-  font-weight: bold;
+/* logo imagen */
+
+.logoJuego{
+    width: 110px;
+    height: auto;
+    transition: filter 0.3s ease;
 }
-.barraNavegacion a:hover {
-  color: #007bff;
+
+.logosNavbar:hover .logoJuego{
+    filter: brightness(1.2);
 }
-.barraNavegacion ul li a{
-    text-decoration: none;
+
+.logosNavbar:focus{
+    outline: solid 2px #d4ff00;
+    outline-offset: 3px;
+}
+
+.logosNavbar:active .logoJuego{
+    filter: brightness(0.8);
+}
+
+.logosNavbar{
+    display: flex;
+    align-items: center;
+    margin: 0;
+}
+
+/* enlaces */
+
+.barraNavegacion .navbar-nav{
+    width: 100%;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+    list-style: none;
+}
+
+.barraNavegacion .nav-link{
     color: #c0def2;
+    border: solid 2px #ff0000;
+    padding: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+    transition: color 0.3s ease,
+    background-color 0.3s ease,
+    border-color 0.3s ease;
 }
+
+/* indicador de pagina actual */
+
+.barraNavegacion .nav-link[aria-current="page"]{
+    color: #d4ff00;
+    text-decoration: underline;
+}
+
+/* hamburguesa */
+
+.barraNavegacion .navbar-toggler{
+    color: #c0def2;
+    border: solid 2px #ff0000;
+    border-radius: 10px;
+    padding: 8px;
+    background-color: transparent;
+    transition: background-color 0.3s ease,
+    border-color 0.3s ease;
+}
+
+/* menu lateral(pantallas chicas) */
+
+.barraNavegacion .drawer:modal{
+    background-color: #242329;
+    color: #c0def2;
+    border-left: solid 2px #ff0000;
+}
+
+.barraNavegacion .drawer:modal .drawer-header,
+.barraNavegacion .drawer:modal .drawer-body{
+    padding: 15px;
+}
+
+.barraNavegacion .drawer-title{
+    color: #d4ff00;
+    font-family: "Jim Nightshade", cursive;
+    font-size: 2rem;
+}
+
+/* hover cuando se pasa arriba el mouse */
+
+.barraNavegacion .nav-link:hover{
+    color: #d4ff00;
+    border-color: #d4ff00;
+    background-color: hsla(240, 7%, 17%, 0.800);
+}
+
+/* focus para la seleccion */
+
+.barraNavegacion .nav-link:focus,
+.barraNavegacion .navbar-toggler:focus,
+.barraNavegacion .btn-close:focus{
+    outline: solid 2px #d4ff00;
+    outline-offset: 3px;
+}
+
+/* active para el click */
+
+.barraNavegacion .nav-link:active{
+    color: #ffffff;
+    background-color: #8b0000;
+}
+
+.barraNavegacion .navbar-toggler:hover{
+    background-color: #383741;
+    border-color: #d4ff00;
+}
+
+.barraNavegacion .navbar-toggler:active{
+    background-color: #8b0000;
+}
+
 /*  Titulo    */
 h1{
     color: #0099ff;
     font-family: "Jim Nightshade", Arial, Helvetica, sans-serif;
     font-size: 2.5rem;
     text-decoration: none;
-    list-style: none;
     width: fit-content;
     border-radius: 20px;
     padding: 20px;
-    margin: 20px auto;
+    margin: 15px auto;
     background-color: hsla(240, 7%, 17%, 0.400);
 }
 
@@ -112,7 +208,7 @@ h2{
     width: fit-content;
     border-radius: 20px;
     padding: 20px;
-    margin: 20px auto;
+    margin: 15px auto;
     text-decoration: underline;
     background-color: hsla(240, 7%, 17%, 0.400);
 }
@@ -125,7 +221,7 @@ h3{
     border: solid 2px #ff0000;
     border-radius: 20px;
     padding: 20px;
-    margin: 20px auto;
+    margin: 15px auto;
     background-color: hsla(240, 7%, 17%, 0.400);
 }
 h4{
@@ -137,7 +233,7 @@ h4{
     border: solid 2px #ff0000;
     border-radius: 20px;
     padding: 20px;
-    margin: 20px auto;
+    margin: 15px auto;
     background-color: hsla(240, 7%, 17%, 0.400);
 
 }
@@ -149,7 +245,8 @@ h4{
     flex-direction: row; 
     flex-wrap: wrap;
     justify-content: center; 
-    gap: 25px; 
+    gap: 25px;
+    margin: 15px auto;
     list-style: none;
     padding: 0;
 }
@@ -183,6 +280,7 @@ ul{
     border: solid 2px #ff0000;
     border-radius: 20px;
     padding: 15px;
+    margin: 15px auto;
     background-color: hsla(240, 7%, 17%, 0.400);
 }
 .historia article{
@@ -272,13 +370,6 @@ ul{
 .parchesDLC{
     list-style: none;
 }
-
-/* Indicador de la página actual */
-.barraNavegacion ul li a[aria-current="page"]{
-    color: #d4ff00;
-    text-decoration: underline;
-}
-
 
 /*  footer  */
 
@@ -386,6 +477,63 @@ img{
     font-size: 18px;
     background-color: hsla(233, 100%, 73%, 0.194);
 }
+/* para el carrusel del index, asi no se deforma la pagina con las img */
+
+.imagenesGraficos{
+    width: 100%;
+    text-align: center;
+}
+.imagenesGraficos figcaption{
+    color: #f5f5dc;
+    font-size: 18px;
+}
+
+.carousel-item img{
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    border: solid 2px #ff0000;
+    border-radius: 15px;
+}
+
+.controlesCarousel{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 10px;
+}
+
+.botonCarousel{
+    color: #c0def2;
+    background-color: transparent;
+    border: solid 2px #ff0000;
+    border-radius: 10px;
+    padding: 10px;
+    transition: 0.3s;
+}
+
+.botonCarousel:hover{
+    color: #d4ff00;
+    border-color: #d4ff00;
+}
+
+.botonCarousel:focus{
+    outline: solid 2px #d4ff00;
+}
+
+.botonCarousel:active{
+    background-color: #8b0000;
+}
+
+/* carrusel de arboles tecnologicos */
+
+#carouselTecnologias img{
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 480px;
+    aspect-ratio: auto;
+}
 
 /* aplicando grid en el index*/
 
@@ -437,6 +585,60 @@ img{
 .parchesDLC .tarjetaContenido{
     height: 100%;
 }
+/* grid en el techtree.html */
+.gridTechTree{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: "introduccion" "ventajas" "galeria";
+
+    gap: 20px;
+    padding: 15px;
+}
+.introduccionTechTree{
+    grid-area: introduccion;
+}
+.gridTechTree .ventajasYDesventajas{
+    grid-area: ventajas;
+}
+
+.galeriaTechTree{
+    grid-area: galeria;
+}
+
+.gridTechTree .tarjetaContenido{
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+}
+
+/* interecciones para los enlaces */
+
+.tarjetaContenido a,
+.listaRedes li a,
+.volverInicio a,
+.barraNavegacion .btn-close{
+    transition: 0.3s;
+}
+
+.tarjetaContenido a:focus,
+.listaRedes li a:focus,
+.volverInicio a:focus{
+    outline: solid 2px #d4ff00;
+}
+
+.tarjetaContenido a:active,
+.listaRedes li a:active,
+.volverInicio a:active{
+    color: #ff0000;
+}
+
+.barraNavegacion .btn-close:hover{
+    opacity: 0.8;
+}
+
+.barraNavegacion .btn-close:active{
+    opacity: 0.5;
+}
 
 /* media query para el escritorio */
 
@@ -460,8 +662,15 @@ img{
 
     .barraNavegacion{
         font-size: 18px;
+        padding: 15px;
+    }
+
+    .logoJuego{
+        width: 180px;
+    }
+
+    .barraNavegacion .navbar-nav{
         gap: 15px;
-        padding: 12px;
     }
 
     /* grid del index */
@@ -482,21 +691,27 @@ img{
         gap: 25px;
     }
 
-    /* tarjetas de contenido index y expansiones */
+    /* grid del techtree */
 
-    .historia,
-    .objetivo,
-    .resumenCivisIndex,
-    .tarjetaContenido{
+    .gridTechTree{
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "introduccion introduccion"
+            "ventajas galeria";
+        gap: 25px;
+        padding: 25px;
+    }
+
+    /* tarjetas de contenido index y expansiones */
+ 
+    .historia, .objetivo, .resumenCivisIndex, .tarjetaContenido{
         padding: 20px;
         gap: 25px;
     }
 
     /* para los listados */
 
-    .listaIndice li,
-    .copyright,
-    .reproductor span{
+    .listaIndice li, .copyright, .reproductor span{
         font-size: 24px;
     }
 

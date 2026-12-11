@@ -19,7 +19,7 @@ footer{
     color: $color-copyright;
     background-color: $fondo-tarjetas;
     margin: 5px auto;
-    padding: 5px $espaciado-pequeno;
+    padding: 5px $espaciado-pequeño;
 }
 
 // redes sociales
@@ -71,7 +71,7 @@ footer{
     gap: $espaciado-desktop;
     @include bordes($radio-borde);
     padding: $espaciado-grande;
-    margin: $espaciado-pequeno auto;
+    margin: $espaciado-pequeño auto;
     color: $color-parrafo;
     font-size: 18px;
     text-decoration: underline;

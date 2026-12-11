@@ -88,9 +88,9 @@ p {
   }
 }
 header figure img {
-  width: 920px;
-  height: 360px;
-  object-fit: fill;
+  width: 100%;
+  max-width: 920px;
+  height: auto;
   display: block;
   margin: 0 auto;
 }
@@ -401,6 +401,11 @@ footer {
   grid-area: galeria;
 }
 
+@media (min-width: 768px) {
+  .parchesDLC {
+    grid-template-columns: 1fr 1fr;
+  }
+}
 @media (min-width: 1024px) {
   .gridIndex {
     grid-template-columns: 1fr 1fr;
@@ -451,6 +456,9 @@ footer {
 
 .tablaCivisIndex img {
   display: block;
+  width: 100%;
+  max-width: 640px;
+  height: auto;
   margin: 0 auto 10px;
 }
 .tablaCivisIndex figcaption {

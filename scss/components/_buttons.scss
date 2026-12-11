@@ -13,7 +13,7 @@
     gap: $espaciado-desktop;
     @include bordes($radio-borde);
     padding: $espaciado-grande;
-    margin: $espaciado-pequeno auto;
+    margin: $espaciado-pequeño auto;
     font-size: 18px;
     background-color: $fondo-volver;
 
@@ -42,7 +42,7 @@
     color: $color-enlace;
     background-color: transparent;
     @include bordes($radio-botones);
-    padding: $espaciado-pequeno;
+    padding: $espaciado-pequeño;
     transition: $transicion;
 
     &:hover{

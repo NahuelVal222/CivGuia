@@ -18,7 +18,7 @@
 
     .navbar-nav{
         width: 100%;
-        gap: $espaciado-pequeno;
+        gap: $espaciado-pequeño;
         flex-wrap: wrap;
         justify-content: center;
         list-style: none;
@@ -29,7 +29,7 @@
     .nav-link{
         color: $color-enlace;
         border: $borde-principal;
-        padding: $espaciado-pequeno;
+        padding: $espaciado-pequeño;
         text-decoration: none;
         font-weight: bold;
         text-align: center;

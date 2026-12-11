@@ -43,7 +43,10 @@
 .tablaCivisIndex{
     img{
         display: block;
-        margin: 0 auto $espaciado-pequeno;
+        width: 100%;
+        max-width: 640px;
+        height: auto;
+        margin: 0 auto $espaciado-pequeño;
     }
     figcaption{
         color: $color-descripcion;
@@ -112,7 +115,7 @@
         font-size: 1.2rem;
         @include flex-center;
         flex-wrap: wrap;
-        gap: $espaciado-pequeno;
+        gap: $espaciado-pequeño;
     }
 }
 

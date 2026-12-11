@@ -81,6 +81,15 @@
 .galeriaTechTree{
     grid-area: galeria;
 }
+
+// mediaquery para tablets, agregada por recomendacion del profe al corregir la entrega 4.
+
+@media (min-width: $breakpoint-tablet){
+
+    .parchesDLC{
+        grid-template-columns: 1fr 1fr;
+    }
+}
 // media query para escritorio
 
 @media (min-width: $breakpoint-desktop){
